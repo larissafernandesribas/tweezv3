@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="jogopag.css"/>
+</head>
+<body>
+
+<div class="navbar">
+<p>TWEEZ</p>
+<img src="imagens/mascote.jpg" alt="mascote"> 
+</div>    
+
+<div class="container">
+   
+    <div class="iframej">
+    <iframe src="https://www.onlinegames.io/games/2022/unity/highway-traffic/index.html" id="jogo" frameborder="0" scrolling="no"></iframe>
+    </div>
+
+   <div class="game-buttons">
+   <button id="fullscreenBtn">Tela Cheia</button>
+   <button id="reloadBtn">Reiniciar</button>
+   <button id="favBtn">Favoritar</button>
+   </div>
+
+<h1>Highway Traffic</h1>
+<p>undefined</p>
+</div>
+
+<div class="btnvoltar">
+<button><a href="index.html">voltar</a></button>
+</div>
+
+<script>
+    const jogo = document.getElementById("jogo");
+    const fullscreenBtn = document.getElementById("fullscreenBtn");
+    const reloadBtn = document.getElementById("reloadBtn");
+    const favBtn = document.getElementById("favBtn");
+
+    fullscreenBtn.addEventListener("click", () => {
+        if (jogo.requestFullscreen) {
+            jogo.requestFullscreen();
+        } else if (jogo.webkitRequestFullscreen) {
+            jogo.webkitRequestFullscreen();
+        } else if (jogo.msRequestFullscreen) {
+            jogo.msRequestFullscreen();
+        }
+    });
+
+    reloadBtn.addEventListener("click", () => {
+        jogo.src = jogo.src;
+    });
+
+    let favoritado = false;
+    favBtn.addEventListener("click", () => {
+        favoritado = !favoritado;
+        favBtn.textContent = favoritado ? "Favoritado" : "Favoritar";
+    });
+</script>
+
+</body>
+</html>

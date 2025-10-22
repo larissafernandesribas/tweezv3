@@ -1,0 +1,164 @@
+body {
+    background-color: black;
+    font-family: retro; 
+
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 15px;
+    z-index: 1000;
+
+}
+
+.navbar img {
+    height: 30px;
+    margin-left: 8px;
+
+}
+
+.container{
+    color: black;
+    background-color: white;
+    width: 70%;
+    height: max-content;  
+    padding: 40px 50px;
+    position: absolute;
+    top: 70px;
+    left: 150px;
+    border-radius: 20px;
+    text-align: left;
+
+}
+
+.iframej{
+    display: flex;
+    justify-content: center;
+
+}
+
+.iframej iframe{
+    border: none;
+    display: block;
+    width: 1300px;
+    height: 750px;
+    border-radius: 20px;
+
+}
+
+.container h1:hover {
+    text-decoration: underline;
+    color: rgb(66, 0, 0);
+
+}
+
+.container p:hover {
+    text-decoration: underline;
+    cursor: pointer;
+    color: rgb(66, 0, 0);
+
+}
+
+.btnvoltar button {
+    border-radius: 9px;
+    border: none;
+}
+
+.btnvoltar a {
+    
+    color: rgb(0, 0, 0);
+    font-family: retro;
+    font-size: 18px;
+    width: 90px;
+    height: 30px;
+    text-align: center; 
+    text-decoration: none;
+    margin-top: 30px;
+    margin-bottom: 0%;
+    border-radius: 8px;   
+
+}
+
+
+
+.game-buttons {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center; 
+    gap: 15px;               
+}
+
+
+.game-buttons button {
+    display: flex;
+    align-items: center;     
+    justify-content: center; 
+    width: 120px;            
+    height: 40px;            
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    font-family: retro;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.game-buttons button:hover {
+    background-color: rgb(66, 0, 0);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* todas as fontes :3 */
+
+@font-face {
+font-family: 'birdy'; 
+src: url('fontes/birdy.ttf') format('truetype'); }
+@font-face {
+font-family: 'digivolve'; 
+src: url('fontes/digivolve.otf') format('truetype'); }
+@font-face {
+font-family: 'pixel'; 
+src: url('fontes/pixel.ttf') format('truetype'); }
+@font-face {
+font-family: 'gameplay'; 
+src: url('fontes/gameplay.ttf') format('truetype'); }
+@font-face {
+font-family: 'retro'; 
+src: url('fontes/retro.ttf') format('truetype'); }
+@font-face {
+font-family: 'jersey'; 
+src: url('fontes/jersey10.ttf') format('truetype'); }
+
+
+
+

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="jogos.css"/>
+    
+</head>
+<body>
+
+  <div class="navbar">
+  <p>TWEEZ</p>
+  <img src="imagens/mascote.jpg" alt="mascote"> 
+  
+  <div class="perfil-icon" onclick="togglePerfil()"> 
+  <span class="material-symbols-outlined">account_circle</span> 
+  </div>
+  <div class="filtros">
+  <button data-filtro="todos">todos</button>
+  <button data-filtro="ação">ação</button>
+  <button data-filtro="corrida">corrida</button>
+  <button data-filtro="plataforma">plataforma</button>
+  <button data-filtro="criatividade">criatividade</button>
+  <button data-filtro="competição">competição</button>
+</div>
+
+  </div>
+
+<div id="perfil-menu" class="perfil-menu">
+  <button class="fechar-btn" onclick="togglePerfil()">✖</button>
+  <h2>Meu Perfil</h2>
+  <button><a href="favoritos.html">Favoritos</a></button>
+  <button>Opções</button>
+  <button><a href="index.html">Sair</a></button>
+</div>  
+
+<div class="jogos" id="lista-jogos">
+
+  <div class="botoes2">
+    <button><a href="sobre.html">sobre</a></button>
+    <button><a href="nosapoie.html">nos apoie</a></button>
+  </div>
+</div>
+
+<script src="gerarCards.js"></script>
+
+
+   
+    
+        
+ 
+
+
+  
+
+    
+
+               <script>
+              function togglePerfil() {
+             const menu = document.getElementById("perfil-menu");
+             menu.classList.toggle("active");
+             }
+             
+</script>
+
+<script>
+  const botoes = document.querySelectorAll('.filtros button');
+  const jogos = document.querySelectorAll('.container');
+
+  botoes.forEach(botao => {
+    botao.addEventListener('click', () => {
+      const filtro = botao.getAttribute('data-filtro');
+
+      jogos.forEach(jogo => {
+        const categoria = jogo.getAttribute('data-categoria');
+        if (filtro === 'todos' || categoria === filtro) {
+          jogo.style.display = 'block';
+        } else {
+          jogo.style.display = 'none';
+        }
+      });
+    });
+  });
+</script>
+  
+              
+</body>
+</html>
